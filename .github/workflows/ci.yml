@@ -20,7 +20,7 @@ jobs:
       CACHIX_AUTH_TOKEN: ${{ secrets.CACHIX_AUTH_TOKEN }}
 
   required:
-    needs: [nix, codegen]
+    needs: [nix, build, codegen]
     if: always()
     runs-on: ubuntu-latest
     permissions: {}
